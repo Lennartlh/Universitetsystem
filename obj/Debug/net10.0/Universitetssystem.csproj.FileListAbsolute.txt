@@ -1,0 +1,14 @@
+/Users/lennartlarsenhavarstein/RiderProjects/Universitetssystem/Universitetssystem/bin/Debug/net10.0/Universitetssystem
+/Users/lennartlarsenhavarstein/RiderProjects/Universitetssystem/Universitetssystem/bin/Debug/net10.0/Universitetssystem.deps.json
+/Users/lennartlarsenhavarstein/RiderProjects/Universitetssystem/Universitetssystem/bin/Debug/net10.0/Universitetssystem.runtimeconfig.json
+/Users/lennartlarsenhavarstein/RiderProjects/Universitetssystem/Universitetssystem/bin/Debug/net10.0/Universitetssystem.dll
+/Users/lennartlarsenhavarstein/RiderProjects/Universitetssystem/Universitetssystem/bin/Debug/net10.0/Universitetssystem.pdb
+/Users/lennartlarsenhavarstein/RiderProjects/Universitetssystem/Universitetssystem/obj/Debug/net10.0/Universitetssystem.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lennartlarsenhavarstein/RiderProjects/Universitetssystem/Universitetssystem/obj/Debug/net10.0/Universitetssystem.AssemblyInfoInputs.cache
+/Users/lennartlarsenhavarstein/RiderProjects/Universitetssystem/Universitetssystem/obj/Debug/net10.0/Universitetssystem.AssemblyInfo.cs
+/Users/lennartlarsenhavarstein/RiderProjects/Universitetssystem/Universitetssystem/obj/Debug/net10.0/Universitetssystem.csproj.CoreCompileInputs.cache
+/Users/lennartlarsenhavarstein/RiderProjects/Universitetssystem/Universitetssystem/obj/Debug/net10.0/Universitetssystem.dll
+/Users/lennartlarsenhavarstein/RiderProjects/Universitetssystem/Universitetssystem/obj/Debug/net10.0/refint/Universitetssystem.dll
+/Users/lennartlarsenhavarstein/RiderProjects/Universitetssystem/Universitetssystem/obj/Debug/net10.0/Universitetssystem.pdb
+/Users/lennartlarsenhavarstein/RiderProjects/Universitetssystem/Universitetssystem/obj/Debug/net10.0/Universitetssystem.genruntimeconfig.cache
+/Users/lennartlarsenhavarstein/RiderProjects/Universitetssystem/Universitetssystem/obj/Debug/net10.0/ref/Universitetssystem.dll
